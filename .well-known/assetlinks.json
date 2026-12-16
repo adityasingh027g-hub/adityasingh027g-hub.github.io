@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "in.everydayenglish.asha",
+        "sha256_cert_fingerprints": ["7E:56:CA:84:FC:D6:BC:CE:CF:6B:79:EB:BC:1B:9F:62:BD:88:F4:79:A0:8A:B8:D5:FF:AB:CB:66:2D:B0:16:96"]
+      }
+    }]
